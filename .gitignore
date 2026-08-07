@@ -1,0 +1,7 @@
+/build/
+/tools/
+**/target/
+.DS_Store
+
+# Native libraries are reproducible build outputs staged by build-natives/.
+/natives/src/main/resources/libavif-natives/
